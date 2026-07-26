@@ -1,8 +1,14 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #08090a;
+  --foreground: #e5e5e6;
+  --foreground-secondary: #ffffff;
+  --background-secondary: #ffffff14;
+  --foreground-tertiary: #8a8f98;
+  --background-tertiary: #ffffff0d;
+  --foreground-quaternary: #f7f8f8;
+  --background-quaternary: #ffffff0a;
 }
 
 @theme inline {
