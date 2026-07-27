@@ -11,7 +11,7 @@ import { SiGooglesheets } from "react-icons/si";
 export const integrations = [
   {
     title: "GitHub",
-    description: "Connect GitHub to automate PR workflows,...",
+    description: "Connect GitHub to automate PR workflows, review code in Linear, sync issues and understand your codebase with Linear Agent",
     icon: FaGithub,
   },
   {
@@ -31,12 +31,12 @@ export const integrations = [
   },
   {
     title: "Intercom",
-    description: "Keep a tight feedback loop with customers and...",
+    description: "Keep a tight feedback loop with customers and streamline bug reports",
     icon: FaIntercom,
   },
   {
     title: "Google Sheets",
-    description: "Build custom dashboards and analytics from issue...",
+    description: "Build custom dashboards and analytics from issue and project data",
     icon: SiGooglesheets,
   },
 ];

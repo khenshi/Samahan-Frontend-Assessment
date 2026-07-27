@@ -16,11 +16,14 @@ export default function Home() {
           className="
             mx-auto
             mt-6
+            px-12
             max-w-3xl
-            text-5xl
+            text-3xl
             font-semibold
             tracking-tight
             text-(--foreground)
+            sm:text-4xl
+            lg:text-5xl
           "
         >
           Key integrations to enhance your Linear experience
@@ -30,7 +33,7 @@ export default function Home() {
 
       <section className="mx-auto max-w-6xl px-6 pb-24">
 
-        <div className="grid gap-6 md:grid-cols-2 xl:grid-cols-3">
+        <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
           {integrations.map((integration) => (
             <IntegrationCard
               key={integration.title}

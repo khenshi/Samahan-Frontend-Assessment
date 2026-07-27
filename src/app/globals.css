@@ -9,6 +9,7 @@
   --background-tertiary: #ffffff0d;
   --foreground-quaternary: #f7f8f8;
   --background-quaternary: #ffffff0a;
+  --card-hover: #1c1c1f;
 }
 
 @theme inline {

@@ -1,4 +1,9 @@
+"use client";
+
 import Link from "next/link";
+import { Menu, X } from "lucide-react";
+import MobileMenu from "./MobileMenu";
+import { useState } from "react";
 
 const navItems = [
     "Products",
@@ -9,7 +14,10 @@ const navItems = [
 ]
 
 export default function Navbar() {
+  const [isOpen, setOpen] = useState(false);
+
   return (
+    <>
     <header className="fixed z-50 w-full min-h-18 
         bg-[color-mix(in_oklab,var(--background)_90%,transparent)]
         backdrop-blur-xl
@@ -57,10 +65,29 @@ export default function Navbar() {
                 >
                     Sign up
                 </button>
+                <button onClick={() => {setOpen(!isOpen)}} className="relative flex ml-6 h-6 w-6 items-center justify-center md:hidden ">
+                    <span
+                        className={`absolute h-px w-4 bg-[var(--foreground)] transition-all duration-300 ${
+                            isOpen ? "rotate-45" : "-translate-y-1"
+                        }`}
+                    />
+                    <span
+                        className={`absolute h-px w-4 bg-[var(--foreground)] transition-all duration-300 ${
+                            isOpen ? "-rotate-45" : "translate-y-1"
+                        }`}
+                    />
+                </button>
             </div>
+            
+            
         </div>
 
       </nav>
     </header>
+    <MobileMenu
+        isOpen={isOpen}
+        onClose={() => setOpen(false)}
+    />
+    </>
   );
 }
