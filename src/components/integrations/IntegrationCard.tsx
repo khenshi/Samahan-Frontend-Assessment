@@ -5,15 +5,17 @@ interface Props {
   title: string;
   description: string;
   icon: React.ElementType;
+  href: string;
 }
 
 export default function IntegrationCard({
   title,
   description,
   icon: Icon,
+  href,
 }: Props) {
   return (
-      <Link href="/" className=" group rounded-2xl border border-(--background-quaternary) bg-(--background-quaternary) transition-all duration-300 min-h-92 min-w-79.5 max-w-175 hover:bg-(--card-hover)">
+      <Link href={href} className=" group rounded-2xl border border-(--background-quaternary) bg-(--background-quaternary) transition-all duration-300 min-h-92 min-w-79.5 max-w-175 hover:bg-(--card-hover)">
         <div className="flex items-center justify-center w-full h-60">
           <Icon
             strokeWidth={1.5}

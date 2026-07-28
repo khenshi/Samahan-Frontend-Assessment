@@ -18,13 +18,14 @@ export default function Navbar() {
 
   return (
     <>
-    <header className="fixed z-50 w-full min-h-18 
+    <header className="fixed z-50 w-full min-h-14
         bg-[color-mix(in_oklab,var(--background)_90%,transparent)]
         backdrop-blur-xl
         border-b border-white/10
         shadow-[0_8px_32px_rgba(0,0,0,0.12)]
+        sm:min-h-18
     ">
-      <nav className="mx-auto flex items-center justify-between px-9 py-4">
+      <nav className="mx-auto w-full max-w-7xl h-full flex items-center justify-between px-6 lg:px-9 py-4">
         
         {/* Logo */}
         <svg 
